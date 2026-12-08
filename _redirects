@@ -23,4 +23,4 @@ https://satx.caringnannies.com/*  https://caringnannies.com/  301!
 /blog        /guides/             301
 
 # Build scripts are not part of the site
-/_build/*  /  404
+/_build/*  /  404!
