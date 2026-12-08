@@ -37,9 +37,9 @@
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Caring Nannies Austin, Quietly trusted since 1989">
+  <meta name="twitter:title" content="Nanny Agency Austin, TX | Caring Nannies">
   <meta name="twitter:image" content="https://caringnannies.com/images/hero.jpg">
-  <meta name="twitter:description" content="Austin's quietly trusted nanny agency. Five-step vetting, concierge match, six-month fit guarantee.">
+  <meta name="twitter:description" content="Austin nanny agency, est. 1989. Full-time, part-time and night nannies, five-step vetted and matched in about 14 days. Six-month fit guarantee.">
 
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -54,66 +54,265 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    "name": "Caring Nannies of Austin",
-    "description": "Austin's quietly trusted nanny agency, established 1989. Full-time nannies, part-time care, night nannies, after-school care, babysitting, and senior care.",
-    "url": "https://caringnannies.com/austin/",
-    "telephone": "+1-737-260-7838",
-    "email": "samantha@caringnannies.com",
-    "foundingDate": "1989",
-    "areaServed": [{"@type": "City", "name": "Austin"}, {"@type": "City", "name": "West Lake Hills"}, {"@type": "City", "name": "Rollingwood"}, {"@type": "City", "name": "Bee Cave"}, {"@type": "City", "name": "Lakeway"}, {"@type": "City", "name": "Round Rock"}, {"@type": "City", "name": "Cedar Park"}, {"@type": "City", "name": "Pflugerville"}, {"@type": "City", "name": "Dripping Springs"}, {"@type": "City", "name": "Georgetown"}],
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Austin",
-      "addressRegion": "TX",
-      "addressCountry": "US"
-    },
-    "openingHoursSpecification": [
+    "@graph": [
       {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-        "opens": "07:00",
-        "closes": "21:00"
+        "@type": "Organization",
+        "@id": "https://caringnannies.com/#organization",
+        "name": "Caring Nannies, LLC",
+        "alternateName": "Caring Nannies",
+        "url": "https://caringnannies.com/",
+        "logo": "https://caringnannies.com/images/caring-nannies-logo.png",
+        "foundingDate": "1989",
+        "founder": {
+          "@type": "Person",
+          "name": "Millie"
+        },
+        "sameAs": [
+          "https://www.facebook.com/caringnannies",
+          "https://www.instagram.com/caringnannies",
+          "https://www.linkedin.com/company/caringnannies"
+        ]
+      },
+      {
+        "@type": [
+          "LocalBusiness",
+          "EmploymentAgency"
+        ],
+        "@id": "https://caringnannies.com/austin/#business",
+        "name": "Caring Nannies of Austin",
+        "description": "Nanny agency in Austin, Texas. Full-time, part-time, night and after-school nannies, babysitters and senior companions, vetted in five steps, with a six-month fit guarantee. Part of Caring Nannies, founded in 1989.",
+        "url": "https://caringnannies.com/austin/",
+        "telephone": "+1-737-260-7838",
+        "email": "samantha@caringnannies.com",
+        "image": "https://caringnannies.com/images/hero.jpg",
+        "foundingDate": "1989",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Austin",
+          "addressRegion": "TX",
+          "addressCountry": "US"
+        },
+        "areaServed": [
+          {
+            "@type": "City",
+            "name": "Austin"
+          },
+          {
+            "@type": "City",
+            "name": "West Lake Hills"
+          },
+          {
+            "@type": "City",
+            "name": "Rollingwood"
+          },
+          {
+            "@type": "City",
+            "name": "Bee Cave"
+          },
+          {
+            "@type": "City",
+            "name": "Lakeway"
+          },
+          {
+            "@type": "City",
+            "name": "Round Rock"
+          },
+          {
+            "@type": "City",
+            "name": "Cedar Park"
+          },
+          {
+            "@type": "City",
+            "name": "Pflugerville"
+          },
+          {
+            "@type": "City",
+            "name": "Dripping Springs"
+          },
+          {
+            "@type": "City",
+            "name": "Georgetown"
+          }
+        ],
+        "openingHoursSpecification": [
+          {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday",
+              "Saturday",
+              "Sunday"
+            ],
+            "opens": "07:00",
+            "closes": "21:00"
+          }
+        ],
+        "parentOrganization": {
+          "@id": "https://caringnannies.com/#organization"
+        },
+        "sameAs": [
+          "https://www.facebook.com/caringnannies",
+          "https://www.instagram.com/caringnannies",
+          "https://www.linkedin.com/company/caringnannies"
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Nanny and family care services",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Full-Time Nanny in Austin, TX",
+                "url": "https://caringnannies.com/austin/full-time-nanny/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Part-Time Nanny in Austin, TX",
+                "url": "https://caringnannies.com/austin/part-time-nanny/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Night Nanny in Austin, TX",
+                "url": "https://caringnannies.com/austin/night-nanny/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "After-School Nanny in Austin, TX",
+                "url": "https://caringnannies.com/austin/after-school-nanny/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Babysitters in Austin, TX",
+                "url": "https://caringnannies.com/austin/babysitters/"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Senior Care in Austin, TX",
+                "url": "https://caringnannies.com/austin/senior-care/"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How long does it usually take to find the right person?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Most full-time searches in Austin take about two weeks from the first call. Roles with unusual requirements, such as a second language, special-needs experience or regular travel, can take longer. Night nanny and sitter requests are usually arranged within days. Samantha will give you an honest estimate on the first call."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What happens if our nanny is sick or on vacation?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Full-time clients can call on our backup sitters, who are vetted the same way, often on the same day. Cover is usually for one to three days, with no agency fee. You pay the sitter's hourly rate directly."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I interview multiple candidates?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Most families meet two or three candidates from the shortlist and choose from there. If nobody feels right, we search again at no extra fee."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What about summer travel, does she come with us?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Often, yes. Plenty of families bring their nanny on trips. We help you put it in the offer letter at the outset: travel days, lodging and overtime, so the terms are settled before the first trip."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What's the average Austin nanny salary?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "For full-time, experienced nannies in Austin, we see $25 to $35/hr depending on years of experience, languages, special-needs experience, driving, and overnight comfort. We benchmark every offer to current market and to the household, over- or under-paying both create churn, which we want to prevent."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Do your nannies do household management, laundry, errands, dinner?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "The children's laundry, the children's meals and tidying the spaces they use are standard. Adult laundry, deep cleaning and family meal prep are included only when they are written into the role from the start and paid for. We help you set that boundary clearly."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Are your nannies bilingual?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "About 40% of the agency's active roster speaks Spanish fluently. Mandarin, French and ASL are possible on a longer timeline. Tell Samantha what matters to your family on the first call."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which parts of Austin do you serve?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Austin and the communities around it: Tarrytown, West Lake Hills, Rollingwood, Bee Cave, Lakeway, Round Rock, Cedar Park, Pflugerville, Dripping Springs and Georgetown. If you are a little further out, call us and we will tell you honestly whether we can serve you well."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who will I work with in Austin?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Samantha Fuhrmann, who runs Caring Nannies in Austin and is part of the family behind the agency. She leads your search herself, and every caregiver she introduces has passed the same five-step vetting Millie built in San Antonio."
+            }
+          }
+        ],
+        "@id": "https://caringnannies.com/austin/#faq"
       }
-    ],
-    "sameAs": [
-      "https://www.facebook.com/caringnannies",
-      "https://www.instagram.com/caringnannies",
-      "https://www.linkedin.com/company/caringnannies"
-    ],
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Family Care Services",
-      "itemListElement": [
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Full-Time Nanny Placement"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Part-Time Nanny Placement"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Night Nanny & Sleep Training"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "After-School Care"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Babysitting Membership"}},
-        {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Senior Care"}}
-      ]
-    }
+    ]
   }
   </script>
 </head>
-<body class="font-sans text-charcoal bg-paper antialiased">
+<body class="font-sans text-charcoal bg-paper antialiased" data-market="ATX">
 
 <!-- ═══ NAVIGATION ═══ -->
 <header id="navbar" class="fixed top-0 left-0 right-0 z-50">
   <nav class="max-w-[1280px] mx-auto px-6 lg:px-10 py-5 flex items-center justify-between">
     <a href="#top" class="flex items-baseline gap-3">
       <span class="font-serif text-2xl font-medium nav-logo-text tracking-tight">Caring Nannies</span>
-      <span class="hidden sm:inline nav-link text-[10px] tracking-micro uppercase opacity-70">Austin · Est. 1989</span>
+      <span class="hidden sm:inline lg:hidden xl:inline nav-link text-[10px] tracking-micro uppercase opacity-70 whitespace-nowrap">Austin · Est. 1989</span>
     </a>
 
-    <div class="hidden lg:flex items-center gap-9">
-      <a href="#story" class="nav-link text-[12px] font-medium tracking-micro uppercase ed-link">Our Story</a>
-      <a href="#services" class="nav-link text-[12px] font-medium tracking-micro uppercase ed-link">Services</a>
-      <a href="#vetting" class="nav-link text-[12px] font-medium tracking-micro uppercase ed-link">The Vetting</a>
-      <a href="#families" class="nav-link text-[12px] font-medium tracking-micro uppercase ed-link">Families</a>
-      <a href="#faq" class="nav-link text-[12px] font-medium tracking-micro uppercase ed-link">FAQ</a>
-      <a href="/" class="nav-link text-[12px] font-medium tracking-micro uppercase ed-link">San Antonio</a>
-      <a href="#contact" class="bg-paper text-navy hover:bg-champagne hover:text-navy transition-colors px-5 py-2.5 text-[11px] font-semibold tracking-micro uppercase">
+    <div class="hidden lg:flex items-center gap-7">
+            <a href="#services" class="nav-link text-[12px] font-medium tracking-micro uppercase ed-link whitespace-nowrap">Services</a>
+      <a href="#vetting" class="nav-link text-[12px] font-medium tracking-micro uppercase ed-link whitespace-nowrap">Vetting</a>
+      <a href="/how-our-fee-works/" class="nav-link text-[12px] font-medium tracking-micro uppercase ed-link whitespace-nowrap">Our Fee</a>
+      <a href="/reviews/" class="nav-link text-[12px] font-medium tracking-micro uppercase ed-link whitespace-nowrap">Reviews</a>
+      <a href="/about/" class="nav-link text-[12px] font-medium tracking-micro uppercase ed-link whitespace-nowrap">About</a>
+      <a href="/" class="nav-link text-[12px] font-medium tracking-micro uppercase ed-link whitespace-nowrap">San Antonio</a>
+      <a href="#contact" class="bg-paper text-navy hover:bg-champagne hover:text-navy transition-colors px-5 py-2.5 text-[11px] font-semibold tracking-micro uppercase whitespace-nowrap">
         Schedule a call
       </a>
     </div>
@@ -127,11 +326,12 @@
 
   <div id="mobile-menu" class="hidden lg:hidden bg-paper border-t border-navy/10">
     <div class="px-6 py-5 space-y-4">
-      <a href="#story" class="block text-sm font-medium text-navy">Our Story</a>
-      <a href="#services" class="block text-sm font-medium text-navy">Services</a>
-      <a href="#vetting" class="block text-sm font-medium text-navy">The Vetting</a>
-      <a href="#families" class="block text-sm font-medium text-navy">Families</a>
+            <a href="#services" class="block text-sm font-medium text-navy">Services</a>
+      <a href="#vetting" class="block text-sm font-medium text-navy">Vetting</a>
+      <a href="/how-our-fee-works/" class="block text-sm font-medium text-navy">Our Fee</a>
+      <a href="/reviews/" class="block text-sm font-medium text-navy">Reviews</a>
       <a href="#faq" class="block text-sm font-medium text-navy">FAQ</a>
+      <a href="/about/" class="block text-sm font-medium text-navy">About</a>
       <a href="/" class="block text-sm font-medium text-navy">San Antonio</a>
       <a href="#contact" class="block bg-navy text-paper text-center px-6 py-3 text-[11px] font-semibold tracking-micro uppercase">Schedule a call</a>
     </div>
@@ -154,10 +354,10 @@
           <span class="rule"></span>The nanny network Austin mothers actually text each other about
         </p>
         <h1 class="font-serif text-[44px] sm:text-6xl lg:text-[80px] font-[450] text-paper leading-[1.02] tracking-tight mb-8" style="text-wrap: balance;">
-          Austin's <em class="italic font-[450] text-champagne">Premier</em> Family Care Agency
+          Austin Nanny Agency, <em class="italic font-[450] text-champagne">Personally</em> Matched
         </h1>
         <p class="text-paper/85 text-lg lg:text-xl leading-relaxed mb-10 max-w-2xl font-light">
-          Since 1989, the quietly trusted introduction between Texas's most particular households, now matching families across Austin, and the caregivers we'd hire for our own children. Five-step vetting. Hand-selected by Millie herself. A six-month fit guarantee.
+          Caring Nannies has introduced Texas families to exceptional caregivers since 1989. In Austin, Samantha Fuhrmann leads every search herself. Five-step vetting, a shortlist within days, and a six-month fit guarantee.
         </p>
         <div class="flex flex-col sm:flex-row gap-3">
           <a href="#contact" class="bg-paper text-ink px-8 py-4 text-[11px] font-semibold tracking-micro uppercase text-center hover:bg-champagne transition-colors">
@@ -176,7 +376,7 @@
             <span class="block font-serif text-2xl font-[500] text-paper group-hover:text-champagne transition-colors">(737) 260-7838</span>
           </span>
         </a>
-        <p class="mt-4 text-paper/60 text-xs">Caregiver, not a family? <a href="https://app.caringnannies.com/portal/nanny" class="text-champagne ed-link">Apply to join our roster →</a></p>
+        <p class="mt-4 text-paper/60 text-xs">Caregiver, not a family? <a href="/nanny-jobs/" class="text-champagne ed-link">See nanny jobs and apply →</a></p>
         <div class="mt-10 flex flex-wrap items-center gap-x-8 gap-y-3 text-paper/65 text-xs">
           <span class="flex items-center gap-2">
             <span class="w-1.5 h-1.5 rounded-full bg-champagne"></span> Thousands of placements since 1989
@@ -209,25 +409,17 @@
         <span class="text-champagne self-center">◆</span>
         <span class="font-serif text-2xl italic font-[450]">Barton Creek</span>
         <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">Alamo Heights</span>
+        <span class="font-serif text-2xl italic font-[450]">Bee Cave</span>
         <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">Olmos Park</span>
+        <span class="font-serif text-2xl italic font-[450]">Lakeway</span>
         <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">Terrell Hills</span>
+        <span class="font-serif text-2xl italic font-[450]">Round Rock</span>
         <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">Monte Vista</span>
+        <span class="font-serif text-2xl italic font-[450]">Cedar Park</span>
         <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">The Dominion</span>
+        <span class="font-serif text-2xl italic font-[450]">Dripping Springs</span>
         <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">Stone Oak</span>
-        <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">King William</span>
-        <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">Hill Country Village</span>
-        <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">Westover Hills</span>
-        <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">Shavano Park</span>
+        <span class="font-serif text-2xl italic font-[450]">Georgetown</span>
         <span class="text-champagne self-center">◆</span>
         <!-- Group 2 (duplicate for seamless loop) -->
         <span class="font-serif text-2xl italic font-[450]">Tarrytown</span>
@@ -242,56 +434,27 @@
         <span class="text-champagne self-center">◆</span>
         <span class="font-serif text-2xl italic font-[450]">Barton Creek</span>
         <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">Alamo Heights</span>
+        <span class="font-serif text-2xl italic font-[450]">Bee Cave</span>
         <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">Olmos Park</span>
+        <span class="font-serif text-2xl italic font-[450]">Lakeway</span>
         <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">Terrell Hills</span>
+        <span class="font-serif text-2xl italic font-[450]">Round Rock</span>
         <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">Monte Vista</span>
+        <span class="font-serif text-2xl italic font-[450]">Cedar Park</span>
         <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">The Dominion</span>
+        <span class="font-serif text-2xl italic font-[450]">Dripping Springs</span>
         <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">Stone Oak</span>
-        <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">King William</span>
-        <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">Hill Country Village</span>
-        <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">Westover Hills</span>
-        <span class="text-champagne self-center">◆</span>
-        <span class="font-serif text-2xl italic font-[450]">Shavano Park</span>
+        <span class="font-serif text-2xl italic font-[450]">Georgetown</span>
         <span class="text-champagne self-center">◆</span>
       </div>
     </div>
   </section>
 
-  <!-- ═══ A LETTER FROM MILLIE ═══ -->
-  <section id="story" class="py-24 lg:py-36 paper-bg">
-    <div class="max-w-[1100px] mx-auto px-6 lg:px-10 grid lg:grid-cols-12 gap-12 lg:gap-20 items-start">
-      <div class="lg:col-span-4 reveal">
-        <p class="text-[10px] font-medium tracking-micro uppercase text-navy/60 mb-6 ornament">A note from the founder</p>
-        <div class="aspect-[4/5] relative overflow-hidden">
-          <img src="/images/millie.jpg" alt="Millie, founder of Caring Nannies" class="w-full h-full object-cover" loading="lazy" width="1125" height="1406">
-          <div class="absolute bottom-5 left-5 bg-paper/85 backdrop-blur-sm px-3 py-2">
-            <p class="text-[10px] tracking-micro uppercase text-navy/70 font-medium">Millie · Founder</p>
-          </div>
-        </div>
-      </div>
-      <div class="lg:col-span-8 reveal">
-        <h2 class="font-serif text-3xl lg:text-[44px] font-[450] text-navy leading-[1.15] mb-8 tracking-tight" style="text-wrap: balance;">
-          <em class="italic font-[400]">"We started Caring Nannies in our living room in 1989.</em> Thirty-seven years later, I still call every reference myself."
-        </h2>
-        <div class="grid sm:grid-cols-2 gap-8 text-navy/75 leading-relaxed">
-          <p class="dropcap text-[15px]">
-            When a young mother calls me, exhausted, with a toddler on her hip and a newborn she hasn't slept beside in twelve nights, I am not going to hand her a database. I'm going to ask about her in-laws, her commute, whether her dog has opinions, and what her children eat without negotiating.
-          </p>
-          <p class="text-[15px]">
-            That's the difference between a list and a match. We've made thousands of the latter, for a city that gossips. If a placement of ours ever wasn't right, you'd hear about it at school pickup, and we'd hear about it at home. So we've built our work around making sure neither of us ever has to.
-          </p>
-        </div>
-        <p class="font-serif text-2xl italic text-brass mt-10">Millie</p>
-      </div>
+  <!-- ═══ THE FACTS, in plain words ═══ -->
+  <section class="bg-paper py-14 lg:py-20 border-b border-navy/8">
+    <div class="max-w-[1100px] mx-auto px-6 lg:px-10">
+      <p class="text-[10px] font-medium tracking-micro uppercase text-brass mb-5 ornament">In short</p>
+      <p class="font-serif text-xl lg:text-2xl text-navy leading-relaxed font-[450] max-w-4xl">Caring Nannies of Austin is a nanny agency serving Austin, Texas and the communities around it, led by Samantha Fuhrmann and part of a family agency founded in 1989. We place full-time, part-time, night and after-school nannies, babysitters and senior companions, each vetted in five steps, and most matches are made in about 14 days. You pay one flat placement fee, once, and every long-term placement carries a six-month fit guarantee. Call or text <a href="tel:+17372607838" class="underline decoration-brass/60 underline-offset-4">(737) 260-7838</a>, every day from 7 AM to 9 PM.</p>
     </div>
   </section>
 
@@ -318,24 +481,53 @@
     </div>
   </section>
 
+  <!-- ═══ WHERE THE AGENCY COMES FROM ═══ -->
+  <section id="story" class="py-24 lg:py-32 paper-bg">
+    <div class="max-w-[1100px] mx-auto px-6 lg:px-10 grid lg:grid-cols-12 gap-12 lg:gap-20 items-start">
+      <div class="lg:col-span-4 reveal">
+        <p class="text-[10px] font-medium tracking-micro uppercase text-navy/60 mb-6 ornament">The family behind it</p>
+        <div class="aspect-[4/5] relative overflow-hidden">
+          <img src="/images/millie.jpg" alt="Millie, founder of Caring Nannies" class="w-full h-full object-cover" loading="lazy" width="1125" height="1406">
+          <div class="absolute bottom-5 left-5 bg-paper/85 backdrop-blur-sm px-3 py-2">
+            <p class="text-[10px] tracking-micro uppercase text-navy/70 font-medium">Millie · Founder</p>
+          </div>
+        </div>
+      </div>
+      <div class="lg:col-span-8 reveal">
+        <h2 class="font-serif text-3xl lg:text-[44px] font-[450] text-navy leading-[1.15] mb-8 tracking-tight" style="text-wrap: balance;">
+          Founded in a San Antonio living room in 1989. <em class="italic font-[400]">Brought up I-35 by the same family.</em>
+        </h2>
+        <div class="space-y-5 text-navy/75 text-[15px] leading-relaxed max-w-2xl">
+          <p>
+            Millie started Caring Nannies thirty-seven years ago and still calls references herself. The agency has made thousands of matches for South Texas families, most of them through word of mouth.
+          </p>
+          <p>
+            Austin is the first city we have added, and we did it the only way we know how: with a member of the family running it. The vetting, the fee and the guarantee are the ones San Antonio families have relied on for decades. The person you talk to lives here.
+          </p>
+          <p><a href="/about/" class="text-navy underline decoration-brass/60 underline-offset-4">More about Caring Nannies →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- ═══ THE PROMISE, three pillars ═══ -->
   <section class="bg-navy text-paper py-20 lg:py-28">
     <div class="max-w-[1280px] mx-auto px-6 lg:px-10">
       <div class="grid sm:grid-cols-3 gap-10 lg:gap-16">
         <div class="reveal">
           <p class="num-badge text-champagne text-6xl lg:text-7xl mb-3">37</p>
-          <p class="text-[10px] tracking-micro uppercase text-paper/50 mb-2">Years in South Texas</p>
-          <p class="text-paper/85 text-[15px] leading-relaxed">Founded in 1989 by Millie, before there was an app for any of this. Three generations of South Texas families.</p>
+          <p class="text-[10px] tracking-micro uppercase text-paper/50 mb-2">Years as a family agency</p>
+          <p class="text-paper/85 text-[15px] leading-relaxed">Founded by Millie in San Antonio in 1989 and still run by her family. Austin is led by her daughter-in-law, Samantha.</p>
         </div>
         <div class="reveal sm:border-x border-paper/10 sm:px-10">
           <p class="num-badge text-champagne text-6xl lg:text-7xl mb-3">5<span class="text-3xl">-step</span></p>
-          <p class="text-[10px] tracking-micro uppercase text-paper/50 mb-2">Vetting protocol</p>
-          <p class="text-paper/85 text-[15px] leading-relaxed">Federal background, MVR, social-media review, two reference calls, and a sit-down at our office. Roughly 1 in 14 applicants make it through.</p>
+          <p class="text-[10px] tracking-micro uppercase text-paper/50 mb-2"><a href="/vetting/" class="hover:text-champagne transition-colors">Vetting protocol →</a></p>
+          <p class="text-paper/85 text-[15px] leading-relaxed">Every Austin caregiver clears a federal background check, a driving record, a social-media review, two reference calls and an in-person interview. About 1 in 14 applicants do.</p>
         </div>
         <div class="reveal">
           <p class="num-badge text-champagne text-6xl lg:text-7xl mb-3">6<span class="text-3xl">-month</span></p>
-          <p class="text-[10px] tracking-micro uppercase text-paper/50 mb-2">Fit guarantee</p>
-          <p class="text-paper/85 text-[15px] leading-relaxed">A full six months. If your nanny isn't right at any point in the first six months, for any reason, we re-match you. No fee, no awkward conversation required. We don't know another agency that does this.</p>
+          <p class="text-[10px] tracking-micro uppercase text-paper/50 mb-2"><a href="/guarantee/" class="hover:text-champagne transition-colors">Fit guarantee →</a></p>
+          <p class="text-paper/85 text-[15px] leading-relaxed">If your Austin placement is not the right fit at any point in the first six months, for any reason, we find you someone new at no charge.</p>
         </div>
       </div>
     </div>
@@ -345,9 +537,9 @@
   <section id="services" class="py-24 lg:py-36 bg-paper">
     <div class="max-w-[1280px] mx-auto px-6 lg:px-10">
       <div class="max-w-2xl mb-16 lg:mb-24 reveal">
-        <p class="text-[10px] font-medium tracking-micro uppercase text-brass mb-5 ornament">What we place</p>
         <h2 class="font-serif text-4xl lg:text-[56px] font-[450] text-navy leading-[1.05] tracking-tight" style="text-wrap: balance;">
-          Six kinds of help, each one a real person, not a profile.
+          <span class="block font-sans text-[10px] font-medium tracking-micro uppercase text-brass mb-5 ornament leading-normal">Nanny and family care services in Austin</span>
+          Six kinds of help for Austin households, each one a person we know.
         </h2>
       </div>
 
@@ -358,13 +550,13 @@
           </div>
           <div class="lg:col-span-3">
             <h3 class="font-serif text-2xl lg:text-3xl font-[500] text-navy leading-tight">Full-Time Nanny</h3>
-            <p class="text-[11px] tracking-micro uppercase text-navy/50 mt-2">25-50 hrs / week · From $$</p>
+            <p class="text-[11px] tracking-micro uppercase text-navy/50 mt-2">25-50 hrs / week</p>
           </div>
           <div class="lg:col-span-6 text-navy/75 text-[15px] leading-relaxed">
-            Your steady. Routines, milestones, the school run, and the part where she texts you a photo of the youngest finally trying broccoli. We help you structure the role and onboard her properly, so the relationship starts on the right foot.
+            One dedicated nanny who owns the weekday, from breakfast to the handover when you get home. Samantha helps you define the role and the offer, so it starts well and lasts.
           </div>
           <div class="lg:col-span-2 lg:text-right">
-            <a href="#contact" class="text-[11px] tracking-micro uppercase text-navy ed-link font-medium">Inquire →</a>
+            <a href="/austin/full-time-nanny/" class="text-[11px] tracking-micro uppercase text-navy ed-link font-medium">Full-Time Nanny details →</a>
           </div>
         </article>
 
@@ -377,10 +569,10 @@
             <p class="text-[11px] tracking-micro uppercase text-navy/50 mt-2">10-24 hrs / week</p>
           </div>
           <div class="lg:col-span-6 text-navy/75 text-[15px] leading-relaxed">
-            For the schedule that doesn't quite need full-time. Two mornings, three afternoons, the gym block on Tuesdays. Same vetting, same person every visit.
+            Built for hybrid weeks: your three office days, or every morning until noon. One consistent nanny on a set pattern, vetted exactly like our full-time placements.
           </div>
           <div class="lg:col-span-2 lg:text-right">
-            <a href="#contact" class="text-[11px] tracking-micro uppercase text-navy ed-link font-medium">Inquire →</a>
+            <a href="/austin/part-time-nanny/" class="text-[11px] tracking-micro uppercase text-navy ed-link font-medium">Part-Time Nanny details →</a>
           </div>
         </article>
 
@@ -393,10 +585,10 @@
             <p class="text-[11px] tracking-micro uppercase text-navy/50 mt-2">Newborn · Sleep training</p>
           </div>
           <div class="lg:col-span-6 text-navy/75 text-[15px] leading-relaxed">
-            Sleep, returned to you. Our newborn specialists arrive at 9pm, take the night shift entirely, and walk you through gentle sleep-training methods if that's the goal. Most mothers book 3 to 5 nights a week for the first 12 weeks.
+            Overnight newborn care from 9pm, so you can sleep. Feeds, changes and settling are handled, with gentle sleep training if you want it. Most families book 3 to 5 nights a week for the first 12 weeks.
           </div>
           <div class="lg:col-span-2 lg:text-right">
-            <a href="#contact" class="text-[11px] tracking-micro uppercase text-navy ed-link font-medium">Inquire →</a>
+            <a href="/austin/night-nanny/" class="text-[11px] tracking-micro uppercase text-navy ed-link font-medium">Night Nanny details →</a>
           </div>
         </article>
 
@@ -409,10 +601,10 @@
             <p class="text-[11px] tracking-micro uppercase text-navy/50 mt-2">3pm-7pm · School-age</p>
           </div>
           <div class="lg:col-span-6 text-navy/75 text-[15px] leading-relaxed">
-            Pickup at St. Andrew's, Casis, St. Gabriel's, Eanes ISD, wherever the carpool line lives. Homework, snacks, a piano lesson, dinner started before you walk in.
+            Pickup at St. Andrew's, Casis, St. Gabriel's or anywhere in Eanes ISD, then snacks, homework and the drive to practice. We match on the route as well as the person, because Austin traffic at 3pm is its own requirement.
           </div>
           <div class="lg:col-span-2 lg:text-right">
-            <a href="#contact" class="text-[11px] tracking-micro uppercase text-navy ed-link font-medium">Inquire →</a>
+            <a href="/austin/after-school-nanny/" class="text-[11px] tracking-micro uppercase text-navy ed-link font-medium">After-School Nanny details →</a>
           </div>
         </article>
 
@@ -425,10 +617,10 @@
             <p class="text-[11px] tracking-micro uppercase text-navy/50 mt-2">On-demand · Date nights</p>
           </div>
           <div class="lg:col-span-6 text-navy/75 text-[15px] leading-relaxed">
-            A bench of vetted sitters you can call on. We aim for same-day coverage when we can, and Wednesday is a safe bet for the weekend. The same handful of faces, so your kids start to know them by name.
+            A small group of vetted sitters for date nights and short-notice days. We aim for same-day coverage when we can, and Wednesday is a safe deadline for the weekend. Useful if you moved here without family nearby.
           </div>
           <div class="lg:col-span-2 lg:text-right">
-            <a href="#contact" class="text-[11px] tracking-micro uppercase text-navy ed-link font-medium">Inquire →</a>
+            <a href="/austin/babysitters/" class="text-[11px] tracking-micro uppercase text-navy ed-link font-medium">Babysitters details →</a>
           </div>
         </article>
 
@@ -441,10 +633,10 @@
             <p class="text-[11px] tracking-micro uppercase text-navy/50 mt-2">Companion · In-home</p>
           </div>
           <div class="lg:col-span-6 text-navy/75 text-[15px] leading-relaxed">
-            For your parents, your in-laws, the part of motherhood nobody writes about. Companionship, light help, a friendly face. The same vetting standard.
+            Companionship and light help at home for a parent or in-law, from someone vetted to the standard we use for children's caregivers. Companion care, not medical care.
           </div>
           <div class="lg:col-span-2 lg:text-right">
-            <a href="#contact" class="text-[11px] tracking-micro uppercase text-navy ed-link font-medium">Inquire →</a>
+            <a href="/austin/senior-care/" class="text-[11px] tracking-micro uppercase text-navy ed-link font-medium">Senior Care details →</a>
           </div>
         </article>
       </div>
@@ -453,14 +645,29 @@
     </div>
   </section>
 
-  <!-- ═══ PULL QUOTE ═══ -->
-  <section class="bg-cream py-20 lg:py-28">
-    <div class="max-w-[1100px] mx-auto px-6 lg:px-10 reveal">
-      <p class="text-[10px] tracking-micro uppercase text-brass mb-6 ornament">From a mother in Olmos Park, San Antonio</p>
-      <blockquote class="font-serif text-3xl sm:text-4xl lg:text-5xl text-navy font-[450] leading-[1.15] tracking-tight" style="text-wrap: balance;">
-        I didn't realize how much energy I was spending second-guessing the person in my house until I stopped having to. <span class="italic text-brass">Lauren has been with us two years.</span> She remembers Eloise's allergy meds before I do.
-      </blockquote>
-      <p class="text-[11px] tracking-micro uppercase text-navy/55 mt-8">A mother of two · Olmos Park</p>
+  <!-- ═══ WHERE WE WORK IN AUSTIN ═══ -->
+  <section id="areas" class="bg-cream py-20 lg:py-28">
+    <div class="max-w-[1100px] mx-auto px-6 lg:px-10 grid lg:grid-cols-12 gap-10 lg:gap-20 reveal">
+      <div class="lg:col-span-5">
+        <h2 class="font-serif text-3xl lg:text-[44px] font-[450] text-navy leading-[1.1] tracking-tight" style="text-wrap: balance;">
+          <span class="block font-sans text-[10px] font-medium tracking-micro uppercase text-brass mb-5 ornament leading-normal">Areas we serve in Austin</span>
+          From Tarrytown to Georgetown.
+        </h2>
+      </div>
+      <div class="lg:col-span-7 space-y-5 text-navy/75 text-[15px] leading-relaxed">
+        <p>
+          <strong class="text-navy">Central and west Austin:</strong> Tarrytown, Old Enfield, Pemberton Heights, Rollingwood, West Lake Hills and Barton Creek.
+        </p>
+        <p>
+          <strong class="text-navy">Around Austin:</strong> Bee Cave, Lakeway, Dripping Springs, Cedar Park, Round Rock, Pflugerville and Georgetown.
+        </p>
+        <p>
+          <strong class="text-navy">Schools we know the pickup line at:</strong> St. Andrew's, Casis, St. Gabriel's and the Eanes ISD campuses, among others.
+        </p>
+        <p>
+          A little further out? Call <a href="tel:+17372607838" class="text-navy underline decoration-brass/60 underline-offset-4">(737) 260-7838</a> and Samantha will tell you honestly whether we can serve you well.
+        </p>
+      </div>
     </div>
   </section>
 
@@ -469,14 +676,14 @@
     <div class="max-w-[1280px] mx-auto px-6 lg:px-10">
       <div class="grid lg:grid-cols-12 gap-12 mb-16">
         <div class="lg:col-span-5 reveal">
-          <p class="text-[10px] font-medium tracking-micro uppercase text-brass mb-5 ornament">The vetting</p>
           <h2 class="font-serif text-4xl lg:text-[56px] font-[450] text-navy leading-[1.05] tracking-tight" style="text-wrap: balance;">
-            Five gates between an application and your front door.
+          <span class="block font-sans text-[10px] font-medium tracking-micro uppercase text-brass mb-5 ornament leading-normal">How we vet nannies</span>
+          Five checks before anyone is introduced to an Austin family.
           </h2>
         </div>
         <div class="lg:col-span-6 lg:col-start-7 reveal">
           <p class="text-navy/70 text-lg leading-relaxed">
-            Of every fourteen caregivers who apply to Caring Nannies, one is offered a place on our roster. Here is the part of our work most agencies hand off to a checkbox.
+            Roughly one applicant in fourteen joins our roster. Samantha applies the same five steps in Austin that Millie built in San Antonio, with nothing skipped because a city is new.
           </p>
         </div>
       </div>
@@ -486,33 +693,34 @@
           <p class="num-badge text-3xl text-brass mb-5">i</p>
           <p class="text-[10px] tracking-micro uppercase text-navy/50 mb-2">Step one</p>
           <h3 class="font-serif text-xl text-navy mb-3 font-[500]">Federal background &amp; MVR</h3>
-          <p class="text-navy/70 text-[14px] leading-relaxed">Multi-state criminal, sex-offender registry, federal court records, and a motor-vehicle history. Re-run annually for active nannies.</p>
+          <p class="text-navy/70 text-[14px] leading-relaxed">A multi-state criminal search, the sex-offender registry, federal court records and a driving record, repeated every year while a nanny is active with us.</p>
         </div>
         <div class="bg-paper p-7 lg:p-8">
           <p class="num-badge text-3xl text-brass mb-5">ii</p>
           <p class="text-[10px] tracking-micro uppercase text-navy/50 mb-2">Step two</p>
           <h3 class="font-serif text-xl text-navy mb-3 font-[500]">Two reference calls</h3>
-          <p class="text-navy/70 text-[14px] leading-relaxed">We don't read references. We call them, and we ask the questions you would. Both must be from past family employers, not friends, not co-workers.</p>
+          <p class="text-navy/70 text-[14px] leading-relaxed">Two past family employers, called by us and asked what a parent would ask. Friends and co-workers do not count.</p>
         </div>
         <div class="bg-paper p-7 lg:p-8">
           <p class="num-badge text-3xl text-brass mb-5">iii</p>
           <p class="text-[10px] tracking-micro uppercase text-navy/50 mb-2">Step three</p>
           <h3 class="font-serif text-xl text-navy mb-3 font-[500]">Social-media audit</h3>
-          <p class="text-navy/70 text-[14px] leading-relaxed">We look at what's public. We're not interested in policing private lives, we're interested in judgement. Both teach us a lot.</p>
+          <p class="text-navy/70 text-[14px] leading-relaxed">A review of what a candidate shares publicly. It is about judgement, not private lives.</p>
         </div>
         <div class="bg-paper p-7 lg:p-8">
           <p class="num-badge text-3xl text-brass mb-5">iv</p>
           <p class="text-[10px] tracking-micro uppercase text-navy/50 mb-2">Step four</p>
           <h3 class="font-serif text-xl text-navy mb-3 font-[500]">In-person interview</h3>
-          <p class="text-navy/70 text-[14px] leading-relaxed">A 90-minute sit-down at our office, with two of our team. CPR + Pediatric First Aid verified at this stage; we pay for it if it's lapsed.</p>
+          <p class="text-navy/70 text-[14px] leading-relaxed">A 90-minute interview in person. CPR and Pediatric First Aid are verified, and we cover the course if a certification has lapsed.</p>
         </div>
         <div class="bg-paper p-7 lg:p-8">
           <p class="num-badge text-3xl text-brass mb-5">v</p>
           <p class="text-[10px] tracking-micro uppercase text-navy/50 mb-2">Step five</p>
           <h3 class="font-serif text-xl text-navy mb-3 font-[500]">Ongoing relationship</h3>
-          <p class="text-navy/70 text-[14px] leading-relaxed">We check in at 30 and 90 days, and quarterly thereafter. We hear about issues before they become reasons to leave.</p>
+          <p class="text-navy/70 text-[14px] leading-relaxed">Check-ins at 30 and 90 days, then every quarter, so small concerns are raised early.</p>
         </div>
       </div>
+      <p class="mt-8 text-[15px]"><a href="/vetting/" class="text-navy underline decoration-brass/60 underline-offset-4">Read the full vetting process →</a></p>
     </div>
   </section>
 
@@ -523,9 +731,9 @@
 
     <div class="max-w-[1280px] mx-auto px-6 lg:px-10 relative">
       <div class="max-w-2xl mb-16 reveal">
-        <p class="text-[10px] font-medium tracking-micro uppercase text-champagne mb-5 ornament">From inquiry to introduction</p>
         <h2 class="font-serif text-4xl lg:text-[56px] font-[450] leading-[1.05] tracking-tight" style="text-wrap: balance;">
-          Most matches are made within fourteen days.
+          <span class="block font-sans text-[10px] font-medium tracking-micro uppercase text-champagne mb-5 ornament leading-normal">How the nanny placement process works</span>
+          From first call to first day in about fourteen days.
         </h2>
       </div>
 
@@ -534,25 +742,25 @@
           <p class="text-[10px] tracking-micro uppercase text-champagne/70 mb-2">Day 1</p>
           <p class="num-badge text-5xl text-champagne mb-4">01</p>
           <h3 class="font-serif text-2xl mb-3 font-[500]">A real conversation</h3>
-          <p class="text-paper/75 text-[14px] leading-relaxed">A 30-minute call with one of our coordinators. Schedule, household, parenting style, the dog with opinions. We listen before we match.</p>
+          <p class="text-paper/75 text-[14px] leading-relaxed">Thirty minutes with Samantha about your week, your children and your household. She listens first and matches second.</p>
         </div>
         <div>
           <p class="text-[10px] tracking-micro uppercase text-champagne/70 mb-2">Days 3-7</p>
           <p class="num-badge text-5xl text-champagne mb-4">02</p>
           <h3 class="font-serif text-2xl mb-3 font-[500]">A shortlist of three</h3>
-          <p class="text-paper/75 text-[14px] leading-relaxed">We hand-pick two to four candidates from our active roster. You receive a brief on each, background, photo, what we noticed about them.</p>
+          <p class="text-paper/75 text-[14px] leading-relaxed">Two to four candidates chosen for your family, each with a written brief: background, photo and what stood out to us.</p>
         </div>
         <div>
           <p class="text-[10px] tracking-micro uppercase text-champagne/70 mb-2">Days 7-12</p>
           <p class="num-badge text-5xl text-champagne mb-4">03</p>
           <h3 class="font-serif text-2xl mb-3 font-[500]">Interviews, in your home</h3>
-          <p class="text-paper/75 text-[14px] leading-relaxed">We schedule everything around you. Half the time, you'll know in the first ten minutes. We coach both sides through any awkward questions.</p>
+          <p class="text-paper/75 text-[14px] leading-relaxed">Meet them at home, at times that suit you. We prepare both sides, including for the questions nobody likes asking.</p>
         </div>
         <div>
           <p class="text-[10px] tracking-micro uppercase text-champagne/70 mb-2">Day 14+</p>
           <p class="num-badge text-5xl text-champagne mb-4">04</p>
           <h3 class="font-serif text-2xl mb-3 font-[500]">A start, and a check-in</h3>
-          <p class="text-paper/75 text-[14px] leading-relaxed">We help with offer letter, payroll setup, a trial week. Then we call at 30 days, 90 days, and stay reachable forever after.</p>
+          <p class="text-paper/75 text-[14px] leading-relaxed">Offer letter, payroll and a trial week, with our help. We call at 30 and 90 days and stay in touch after that.</p>
         </div>
       </div>
     </div>
@@ -563,14 +771,14 @@
     <div class="max-w-[1100px] mx-auto px-6 lg:px-10">
       <div class="grid lg:grid-cols-12 gap-12 mb-16">
         <div class="lg:col-span-5 reveal">
-          <p class="text-[10px] font-medium tracking-micro uppercase text-brass mb-5 ornament">What's included</p>
           <h2 class="font-serif text-4xl lg:text-[52px] font-[450] text-navy leading-[1.05] tracking-tight" style="text-wrap: balance;">
-            One fee, paid once. Then we stay involved.
+          <span class="block font-sans text-[10px] font-medium tracking-micro uppercase text-brass mb-5 ornament leading-normal">How our fee works</span>
+          A single flat fee, then years of support.
           </h2>
         </div>
         <div class="lg:col-span-6 lg:col-start-7 reveal">
           <p class="text-navy/70 text-lg leading-relaxed">
-            We charge a single placement fee when your nanny accepts, never a subscription, never a per-hour cut of her wages. Her ongoing pay is between the two of you, and we'll help you benchmark fairly for Austin. If something changes within six months, we re-match at no charge.
+            You pay one placement fee, once, when your nanny accepts. Nothing monthly and no share of her wages. Her pay is agreed between you, and Samantha helps you benchmark it for Austin. If the fit is not right within six months, we re-match you at no charge.
           </p>
         </div>
       </div>
@@ -578,7 +786,7 @@
       <div class="grid sm:grid-cols-3 gap-px bg-navy/15 border border-navy/15 reveal stagger">
         <div class="bg-paper p-8 lg:p-10">
           <p class="text-[10px] tracking-micro uppercase text-navy/50 mb-4">01 · Vetting</p>
-          <h3 class="font-serif text-2xl text-navy font-[500] mb-4 leading-tight">A roster you'd trust your own children with.</h3>
+          <h3 class="font-serif text-2xl text-navy font-[500] mb-4 leading-tight">Caregivers we would hire ourselves.</h3>
           <ul class="text-navy/75 text-[14px] space-y-2">
             <li class="flex gap-2"><span class="text-brass">·</span> Federal background &amp; MVR</li>
             <li class="flex gap-2"><span class="text-brass">·</span> Two reference calls, by us</li>
@@ -588,7 +796,7 @@
         </div>
         <div class="bg-paper p-8 lg:p-10 border-x sm:border-y-0 border-y border-navy/15">
           <p class="text-[10px] tracking-micro uppercase text-navy/50 mb-4">02 · The match</p>
-          <h3 class="font-serif text-2xl text-navy font-[500] mb-4 leading-tight">A curated shortlist, not a database.</h3>
+          <h3 class="font-serif text-2xl text-navy font-[500] mb-4 leading-tight">A shortlist built for your household.</h3>
           <ul class="text-navy/75 text-[14px] space-y-2">
             <li class="flex gap-2"><span class="text-brass">·</span> 2-4 hand-picked candidates</li>
             <li class="flex gap-2"><span class="text-brass">·</span> Written brief on each one</li>
@@ -598,7 +806,7 @@
         </div>
         <div class="bg-paper p-8 lg:p-10">
           <p class="text-[10px] tracking-micro uppercase text-navy/50 mb-4">03 · The aftercare</p>
-          <h3 class="font-serif text-2xl text-navy font-[500] mb-4 leading-tight">A relationship that lasts past the start date.</h3>
+          <h3 class="font-serif text-2xl text-navy font-[500] mb-4 leading-tight">Support that continues after day one.</h3>
           <ul class="text-navy/75 text-[14px] space-y-2">
             <li class="flex gap-2"><span class="text-brass">·</span> 30 and 90 day check-ins</li>
             <li class="flex gap-2"><span class="text-brass">·</span> The awkward-conversation coaching</li>
@@ -608,7 +816,7 @@
         </div>
       </div>
 
-      <p class="text-[12px] text-navy/55 mt-8 italic max-w-2xl">Placement fees vary by service, hours, and household, we'll walk you through ours on the first call, with no obligation.</p>
+      <p class="text-[12px] text-navy/55 mt-8 italic max-w-2xl">Placement fees vary by service, hours, and household. We'll walk you through ours on the first call, with no obligation, and custom payment plans are available. <a href="/how-our-fee-works/" class="not-italic text-navy underline decoration-brass/60 underline-offset-4">How our fee works →</a></p>
     </div>
   </section>
 
@@ -618,23 +826,12 @@
       <div class="max-w-2xl mb-16 reveal">
         <p class="text-[10px] font-medium tracking-micro uppercase text-brass mb-5 ornament">From our San Antonio families</p>
         <h2 class="font-serif text-4xl lg:text-[56px] font-[450] text-navy leading-[1.05] tracking-tight" style="text-wrap: balance;">
-          Real first names. Real outcomes. Real neighborhoods.
+          What San Antonio families say about us.
         </h2>
-        <p class="text-navy/75 text-[15px] leading-relaxed mt-6">Austin is our newest city, so these come from the San Antonio households we have served since 1989. Austin families will join them here.</p>
+        <p class="text-navy/75 text-[15px] leading-relaxed mt-6">Austin is our newest city, so for now these come from San Antonio households we have served. Austin families will join them here. <a href="/reviews/" class="underline decoration-brass/60 underline-offset-4">Read more reviews →</a></p>
       </div>
 
       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-14 reveal stagger">
-        <figure>
-          <p class="text-brass font-serif text-4xl leading-none mb-4">&ldquo;</p>
-          <blockquote class="font-serif text-xl lg:text-[22px] text-navy leading-snug mb-6 font-[450]" style="text-wrap: pretty;">
-            We hired Marisol in March. By June, my husband stopped sending the "is everything ok at home" texts at 3pm. That's the metric.
-          </blockquote>
-          <figcaption class="border-t border-navy/15 pt-4">
-            <p class="text-[11px] tracking-micro uppercase text-navy font-semibold">Caroline R.</p>
-            <p class="text-[12px] text-navy/55 mt-1">Two girls (3, 1) · Olmos Park · Full-time placement</p>
-          </figcaption>
-        </figure>
-
         <figure>
           <p class="text-brass font-serif text-4xl leading-none mb-4">&ldquo;</p>
           <blockquote class="font-serif text-xl lg:text-[22px] text-navy leading-snug mb-6 font-[450]" style="text-wrap: pretty;">
@@ -642,7 +839,7 @@
           </blockquote>
           <figcaption class="border-t border-navy/15 pt-4">
             <p class="text-[11px] tracking-micro uppercase text-navy font-semibold">Whitney K.</p>
-            <p class="text-[12px] text-navy/55 mt-1">Three boys (8, 6, 2) · Alamo Heights · Full-time placement</p>
+            <p class="text-[12px] text-navy/55 mt-1">Three boys (8, 6, 2) · Alamo Heights, San Antonio · Full-time placement</p>
           </figcaption>
         </figure>
 
@@ -653,29 +850,7 @@
           </blockquote>
           <figcaption class="border-t border-navy/15 pt-4">
             <p class="text-[11px] tracking-micro uppercase text-navy font-semibold">Sarah M.</p>
-            <p class="text-[12px] text-navy/55 mt-1">Newborn + toddler · Stone Oak · Night nanny, 10 weeks</p>
-          </figcaption>
-        </figure>
-
-        <figure>
-          <p class="text-brass font-serif text-4xl leading-none mb-4">&ldquo;</p>
-          <blockquote class="font-serif text-xl lg:text-[22px] text-navy leading-snug mb-6 font-[450]" style="text-wrap: pretty;">
-            My mother-in-law's caregiver came from Caring Nannies. The way they vetted her was the same way they would have vetted someone for my children. That mattered.
-          </blockquote>
-          <figcaption class="border-t border-navy/15 pt-4">
-            <p class="text-[11px] tracking-micro uppercase text-navy font-semibold">Anna V.</p>
-            <p class="text-[12px] text-navy/55 mt-1">Senior care · Terrell Hills · Companion, 18 mo</p>
-          </figcaption>
-        </figure>
-
-        <figure>
-          <p class="text-brass font-serif text-4xl leading-none mb-4">&ldquo;</p>
-          <blockquote class="font-serif text-xl lg:text-[22px] text-navy leading-snug mb-6 font-[450]" style="text-wrap: pretty;">
-            The babysitter membership is the single best money I spend each month. There are six women I trust with my kids now, I had zero before.
-          </blockquote>
-          <figcaption class="border-t border-navy/15 pt-4">
-            <p class="text-[11px] tracking-micro uppercase text-navy font-semibold">Lindsey P.</p>
-            <p class="text-[12px] text-navy/55 mt-1">Boy + girl (5, 3) · Monte Vista · Sitter membership</p>
+            <p class="text-[12px] text-navy/55 mt-1">Newborn + toddler · Stone Oak, San Antonio · Night nanny, 10 weeks</p>
           </figcaption>
         </figure>
 
@@ -686,7 +861,7 @@
           </blockquote>
           <figcaption class="border-t border-navy/15 pt-4">
             <p class="text-[11px] tracking-micro uppercase text-navy font-semibold">Tessa B.</p>
-            <p class="text-[12px] text-navy/55 mt-1">Twins (2) · The Dominion · Full-time, year three</p>
+            <p class="text-[12px] text-navy/55 mt-1">Twins (2) · The Dominion, San Antonio · Full-time, year three</p>
           </figcaption>
         </figure>
       </div>
@@ -702,13 +877,13 @@
       <div class="p-10 lg:p-20 flex flex-col justify-center bg-cream">
         <p class="text-[10px] tracking-micro uppercase text-brass mb-5 ornament">Why our families stay</p>
         <h2 class="font-serif text-3xl lg:text-[44px] text-navy font-[450] leading-[1.1] mb-6 tracking-tight" style="text-wrap: balance;">
-          The unfair advantage of a thirty-seven-year-old rolodex.
+          Why a referral network beats a database.
         </h2>
         <p class="text-navy/75 leading-relaxed mb-5 text-[15px]">
-          Our nannies refer their friends. Their friends refer their friends. Two thirds of our active roster came through a current placement, which means we've already worked with someone who knows them in real life, before they ever sit across from us.
+          Two thirds of our roster came to us through a nanny we had already placed. By the time a candidate sits down with us, someone we trust already knows her in real life.
         </p>
         <p class="text-navy/75 leading-relaxed text-[15px]">
-          That is something an algorithm cannot manufacture, no matter how clever. It is also why we are not in a hurry to be the biggest agency in Texas. We'd rather know everyone on our roster by their first name, and what their kids ate for breakfast.
+          We are building the Austin roster the same way: one referral at a time, and only people Samantha has met in person. It is slower than an app, and it is the reason families stay with us.
         </p>
       </div>
     </div>
@@ -718,9 +893,9 @@
   <section id="faq" class="py-24 lg:py-32 bg-paper">
     <div class="max-w-[1100px] mx-auto px-6 lg:px-10">
       <div class="max-w-2xl mb-12 reveal">
-        <p class="text-[10px] font-medium tracking-micro uppercase text-brass mb-5 ornament">Questions you'd ask a friend</p>
         <h2 class="font-serif text-4xl lg:text-[52px] font-[450] text-navy leading-[1.05] tracking-tight" style="text-wrap: balance;">
-          Things mothers actually want to know.
+          <span class="block font-sans text-[10px] font-medium tracking-micro uppercase text-brass mb-5 ornament leading-normal">Frequently asked questions</span>
+          What Austin parents ask us.
         </h2>
       </div>
 
@@ -728,51 +903,51 @@
         <details class="group border-b border-navy/15 py-6">
           <summary class="flex items-start gap-6">
             <span class="num-badge text-brass text-lg shrink-0 w-10">01</span>
-            <span class="font-serif text-xl lg:text-2xl text-navy font-[500] flex-1" style="text-wrap: balance;">How long does it usually take to find the right person?</span>
+            <h3 class="font-serif text-xl lg:text-2xl text-navy font-[500] flex-1" style="text-wrap: balance;">How long does it usually take to find the right person?</h3>
             <span class="faq-icon text-2xl text-navy shrink-0 leading-none">+</span>
           </summary>
           <div class="pl-16 pr-12 pt-4 text-navy/75 text-[15px] leading-relaxed">
-            Most full-time placements are made within two weeks of our first call, sometimes faster, occasionally longer if the role is unusual (multilingual, special-needs experience, traveling household). Night nanny and sitter requests we typically turn around in days. We'll give you an honest read on timing during the consultation.
+            Most full-time searches in Austin take about two weeks from the first call. Roles with unusual requirements, such as a second language, special-needs experience or regular travel, can take longer. Night nanny and sitter requests are usually arranged within days. Samantha will give you an honest estimate on the first call.
           </div>
         </details>
 
         <details class="group border-b border-navy/15 py-6">
           <summary class="flex items-start gap-6">
             <span class="num-badge text-brass text-lg shrink-0 w-10">02</span>
-            <span class="font-serif text-xl lg:text-2xl text-navy font-[500] flex-1" style="text-wrap: balance;">What happens if our nanny is sick or on vacation?</span>
+            <h3 class="font-serif text-xl lg:text-2xl text-navy font-[500] flex-1" style="text-wrap: balance;">What happens if our nanny is sick or on vacation?</h3>
             <span class="faq-icon text-2xl text-navy shrink-0 leading-none">+</span>
           </summary>
           <div class="pl-16 pr-12 pt-4 text-navy/75 text-[15px] leading-relaxed">
-            Caring Nannies clients have access to our backup pool, vetted sitters who can step in same-day for full-time clients. We typically cover 1 to 3 days at a time at no agency fee; you pay the sitter's hourly rate directly.
+            Full-time clients can call on our backup sitters, who are vetted the same way, often on the same day. Cover is usually for one to three days, with no agency fee. You pay the sitter's hourly rate directly.
           </div>
         </details>
 
         <details class="group border-b border-navy/15 py-6">
           <summary class="flex items-start gap-6">
             <span class="num-badge text-brass text-lg shrink-0 w-10">03</span>
-            <span class="font-serif text-xl lg:text-2xl text-navy font-[500] flex-1" style="text-wrap: balance;">Can I interview multiple candidates?</span>
+            <h3 class="font-serif text-xl lg:text-2xl text-navy font-[500] flex-1" style="text-wrap: balance;">Can I interview multiple candidates?</h3>
             <span class="faq-icon text-2xl text-navy shrink-0 leading-none">+</span>
           </summary>
           <div class="pl-16 pr-12 pt-4 text-navy/75 text-[15px] leading-relaxed">
-            Yes, most of our families meet with two or three. We curate the shortlist, you choose. If none feel right, we go again at no extra fee. We've never had a search go past four candidates.
+            Yes. Most families meet two or three candidates from the shortlist and choose from there. If nobody feels right, we search again at no extra fee.
           </div>
         </details>
 
         <details class="group border-b border-navy/15 py-6">
           <summary class="flex items-start gap-6">
             <span class="num-badge text-brass text-lg shrink-0 w-10">04</span>
-            <span class="font-serif text-xl lg:text-2xl text-navy font-[500] flex-1" style="text-wrap: balance;">What about summer travel, does she come with us?</span>
+            <h3 class="font-serif text-xl lg:text-2xl text-navy font-[500] flex-1" style="text-wrap: balance;">What about summer travel, does she come with us?</h3>
             <span class="faq-icon text-2xl text-navy shrink-0 leading-none">+</span>
           </summary>
           <div class="pl-16 pr-12 pt-4 text-navy/75 text-[15px] leading-relaxed">
-            Often, yes. Many of our families take their nanny to the lake, to Colorado, abroad. We'll help you write that into the offer letter from the start, travel days, lodging expectations, OT, so it's never a surprise conversation.
+            Often, yes. Plenty of families bring their nanny on trips. We help you put it in the offer letter at the outset: travel days, lodging and overtime, so the terms are settled before the first trip.
           </div>
         </details>
 
         <details class="group border-b border-navy/15 py-6">
           <summary class="flex items-start gap-6">
             <span class="num-badge text-brass text-lg shrink-0 w-10">05</span>
-            <span class="font-serif text-xl lg:text-2xl text-navy font-[500] flex-1" style="text-wrap: balance;">What's the average Austin nanny salary?</span>
+            <h3 class="font-serif text-xl lg:text-2xl text-navy font-[500] flex-1" style="text-wrap: balance;">What's the average Austin nanny salary?</h3>
             <span class="faq-icon text-2xl text-navy shrink-0 leading-none">+</span>
           </summary>
           <div class="pl-16 pr-12 pt-4 text-navy/75 text-[15px] leading-relaxed">
@@ -783,28 +958,28 @@
         <details class="group border-b border-navy/15 py-6">
           <summary class="flex items-start gap-6">
             <span class="num-badge text-brass text-lg shrink-0 w-10">06</span>
-            <span class="font-serif text-xl lg:text-2xl text-navy font-[500] flex-1" style="text-wrap: balance;">Do your nannies do household management, laundry, errands, dinner?</span>
+            <h3 class="font-serif text-xl lg:text-2xl text-navy font-[500] flex-1" style="text-wrap: balance;">Do your nannies do household management, laundry, errands, dinner?</h3>
             <span class="faq-icon text-2xl text-navy shrink-0 leading-none">+</span>
           </summary>
           <div class="pl-16 pr-12 pt-4 text-navy/75 text-[15px] leading-relaxed">
-            Children's laundry, children's meals, tidying common spaces children use, yes, that's standard. Adult laundry, deep cleaning, full meal prep for the family, only if it's written into the role from the beginning, and compensated for. We help you draw that line clearly so resentment never has a place to grow.
+            The children's laundry, the children's meals and tidying the spaces they use are standard. Adult laundry, deep cleaning and family meal prep are included only when they are written into the role from the start and paid for. We help you set that boundary clearly.
           </div>
         </details>
 
         <details class="group border-b border-navy/15 py-6">
           <summary class="flex items-start gap-6">
             <span class="num-badge text-brass text-lg shrink-0 w-10">07</span>
-            <span class="font-serif text-xl lg:text-2xl text-navy font-[500] flex-1" style="text-wrap: balance;">Are your nannies bilingual?</span>
+            <h3 class="font-serif text-xl lg:text-2xl text-navy font-[500] flex-1" style="text-wrap: balance;">Are your nannies bilingual?</h3>
             <span class="faq-icon text-2xl text-navy shrink-0 leading-none">+</span>
           </summary>
           <div class="pl-16 pr-12 pt-4 text-navy/75 text-[15px] leading-relaxed">
-            About 40% of our active roster speaks Spanish fluently. We can also source Mandarin, French, and ASL on a longer timeline. Tell us what matters on the call.
+            About 40% of the agency's active roster speaks Spanish fluently. Mandarin, French and ASL are possible on a longer timeline. Tell Samantha what matters to your family on the first call.
           </div>
         </details>
         <details class="group border-b border-navy/15 py-6">
           <summary class="flex items-start gap-6">
             <span class="num-badge text-brass text-lg shrink-0 w-10">08</span>
-            <span class="font-serif text-xl lg:text-2xl text-navy font-[500] flex-1" style="text-wrap: balance;">Which parts of Austin do you serve?</span>
+            <h3 class="font-serif text-xl lg:text-2xl text-navy font-[500] flex-1" style="text-wrap: balance;">Which parts of Austin do you serve?</h3>
             <span class="faq-icon text-2xl text-navy shrink-0 leading-none">+</span>
           </summary>
           <div class="pl-16 pr-12 pt-4 text-navy/75 text-[15px] leading-relaxed">
@@ -814,7 +989,7 @@
         <details class="group border-b border-navy/15 py-6">
           <summary class="flex items-start gap-6">
             <span class="num-badge text-brass text-lg shrink-0 w-10">09</span>
-            <span class="font-serif text-xl lg:text-2xl text-navy font-[500] flex-1" style="text-wrap: balance;">Who will I work with in Austin?</span>
+            <h3 class="font-serif text-xl lg:text-2xl text-navy font-[500] flex-1" style="text-wrap: balance;">Who will I work with in Austin?</h3>
             <span class="faq-icon text-2xl text-navy shrink-0 leading-none">+</span>
           </summary>
           <div class="pl-16 pr-12 pt-4 text-navy/75 text-[15px] leading-relaxed">
@@ -834,11 +1009,11 @@
           Tell us about your family.
         </h2>
         <p class="text-paper/80 text-lg leading-relaxed mb-6 max-w-md">
-          A coordinator will be in touch within 4 hours, weekday daytime. Initial calls are 30 minutes, no obligation, and and in Austin they are with Samantha.
+          A coordinator will be in touch within 4 hours, weekday daytime. Initial calls are 30 minutes, no obligation, and in Austin they are with Samantha.
         </p>
         <div class="flex flex-wrap gap-x-6 gap-y-2 mb-10">
           <a href="https://app.caringnannies.com/portal/family" class="text-champagne text-[12px] tracking-micro uppercase ed-link font-medium">Complete the full family intake →</a>
-          <a href="https://app.caringnannies.com/portal/nanny" class="text-paper/60 text-[12px] tracking-micro uppercase ed-link font-medium hover:text-paper">For caregivers · Apply →</a>
+          <a href="/nanny-jobs/" class="text-paper/60 text-[12px] tracking-micro uppercase ed-link font-medium hover:text-paper">For caregivers · Nanny jobs →</a>
         </div>
 
         <div class="space-y-5">
@@ -940,9 +1115,11 @@
               <option value="" class="text-charcoal">Select…</option>
               <option value="Google search" class="text-charcoal">Google search</option>
               <option value="Google Maps" class="text-charcoal">Google Maps</option>
+              <option value="ChatGPT or another AI assistant" class="text-charcoal">ChatGPT or another AI assistant</option>
               <option value="Friend or family" class="text-charcoal">Friend or family</option>
               <option value="Doctor or pediatrician" class="text-charcoal">Doctor or pediatrician</option>
               <option value="School" class="text-charcoal">School</option>
+              <option value="Employer" class="text-charcoal">Employer</option>
               <option value="Facebook or Instagram" class="text-charcoal">Facebook or Instagram</option>
               <option value="Other" class="text-charcoal">Other</option>
             </select>
@@ -968,15 +1145,15 @@
           <p class="text-[11px] text-paper/45 text-center pt-2">Or simply call / text us at <a href="tel:+17372607838" class="text-champagne hover:underline">(737) 260-7838</a>!</p>
         </form>
 
-        <div id="form-success" class="hidden text-center py-16">
+        <div id="form-success" class="hidden text-center py-16" role="status">
           <p class="text-[10px] tracking-micro uppercase text-champagne mb-4">Received</p>
-          <h3 class="font-serif text-3xl text-paper mb-3 font-[500]">Thank you, we'll be in touch.</h3>
+          <p class="font-serif text-3xl text-paper mb-3 font-[500]">Thank you, we'll be in touch.</p>
           <p class="text-paper/70 max-w-sm mx-auto">A coordinator will reach out within four hours, weekday daytime. Check your inbox for a confirmation.</p>
         </div>
 
         <div id="form-error" class="hidden text-center py-16" role="alert">
           <p class="text-[10px] tracking-micro uppercase text-champagne mb-4">Not sent</p>
-          <h3 class="font-serif text-3xl text-paper mb-3 font-[500]">Something went wrong on our end.</h3>
+          <p class="font-serif text-3xl text-paper mb-3 font-[500]">Something went wrong on our end.</p>
           <p class="text-paper/70 max-w-sm mx-auto">Your message did not reach us. Please call or text <a href="tel:+17372607838" class="text-champagne hover:underline">(737) 260-7838</a> and we'll take it from there.</p>
           <button type="button" id="form-retry" class="mt-6 text-[11px] tracking-micro uppercase text-champagne hover:underline">Try the form again</button>
         </div>
@@ -988,30 +1165,64 @@
 <!-- ═══ FOOTER ═══ -->
 <footer class="bg-ink text-paper/60 py-14">
   <div class="max-w-[1280px] mx-auto px-6 lg:px-10">
-    <div class="flex flex-col lg:flex-row justify-between gap-10 lg:items-end">
-      <div>
+    <div class="grid sm:grid-cols-2 lg:grid-cols-12 gap-10">
+      <div class="lg:col-span-4">
         <p class="font-serif text-3xl text-paper font-[450] mb-2">Caring Nannies</p>
-        <p class="text-[12px] text-paper/50 max-w-xs leading-relaxed">A small, family-run agency placing the best caregivers in Austin &amp; San Antonio homes since 1989.</p>
+        <p class="text-[12px] text-paper/50 max-w-xs leading-relaxed">A small, family-run nanny agency placing vetted caregivers in San Antonio and Austin, Texas homes since 1989.</p>
+        <p class="text-[13px] mt-5 leading-relaxed">San Antonio: <a href="tel:+12108802280" class="text-paper hover:text-champagne transition-colors">(210) 880-2280</a><br>Austin: <a href="tel:+17372607838" class="text-paper hover:text-champagne transition-colors">(737) 260-7838</a><br>Every day, 7 AM to 9 PM Central</p>
       </div>
-      <div class="grid grid-cols-2 sm:grid-cols-3 gap-x-12 gap-y-3 text-[12px]">
-        <a href="#story" class="hover:text-paper transition-colors">Our Story</a>
-        <a href="#services" class="hover:text-paper transition-colors">Services</a>
-        <a href="#vetting" class="hover:text-paper transition-colors">The Vetting</a>
-        <a href="#families" class="hover:text-paper transition-colors">Families</a>
-        <a href="#faq" class="hover:text-paper transition-colors">FAQ</a>
-        <a href="#contact" class="hover:text-paper transition-colors">Contact</a>
-        <a href="/" class="hover:text-paper transition-colors">San Antonio</a>
-        <a href="/austin/" class="hover:text-paper transition-colors">Austin</a>
-        <a href="https://app.caringnannies.com/portal/nanny" class="hover:text-paper transition-colors">For Nannies</a>
-        <a href="https://app.caringnannies.com/portal/family/status" class="hover:text-paper transition-colors">Client Portal</a>
-        <a href="/privacy" class="hover:text-paper transition-colors">Privacy</a>
-        <a href="/terms" class="hover:text-paper transition-colors">Terms</a>
-        <a href="/sms-terms" class="hover:text-paper transition-colors">SMS Terms</a>
+      <div class="lg:col-span-8 grid grid-cols-2 lg:grid-cols-4 gap-8">
+      <div>
+        <p class="text-[10px] tracking-micro uppercase text-paper/40 mb-4">San Antonio</p>
+        <ul class="space-y-2.5 text-[13px]">
+          <li><a href="/" class="hover:text-paper transition-colors">San Antonio nanny agency</a></li>
+          <li><a href="/san-antonio/full-time-nanny/" class="hover:text-paper transition-colors">Full-Time Nanny</a></li>
+          <li><a href="/san-antonio/part-time-nanny/" class="hover:text-paper transition-colors">Part-Time Nanny</a></li>
+          <li><a href="/san-antonio/night-nanny/" class="hover:text-paper transition-colors">Night Nanny</a></li>
+          <li><a href="/san-antonio/after-school-nanny/" class="hover:text-paper transition-colors">After-School Nanny</a></li>
+          <li><a href="/san-antonio/babysitters/" class="hover:text-paper transition-colors">Babysitters</a></li>
+          <li><a href="/san-antonio/senior-care/" class="hover:text-paper transition-colors">Senior Care</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-[10px] tracking-micro uppercase text-paper/40 mb-4">Austin</p>
+        <ul class="space-y-2.5 text-[13px]">
+          <li><a href="/austin/" class="hover:text-paper transition-colors">Austin nanny agency</a></li>
+          <li><a href="/austin/full-time-nanny/" class="hover:text-paper transition-colors">Full-Time Nanny</a></li>
+          <li><a href="/austin/part-time-nanny/" class="hover:text-paper transition-colors">Part-Time Nanny</a></li>
+          <li><a href="/austin/night-nanny/" class="hover:text-paper transition-colors">Night Nanny</a></li>
+          <li><a href="/austin/after-school-nanny/" class="hover:text-paper transition-colors">After-School Nanny</a></li>
+          <li><a href="/austin/babysitters/" class="hover:text-paper transition-colors">Babysitters</a></li>
+          <li><a href="/austin/senior-care/" class="hover:text-paper transition-colors">Senior Care</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-[10px] tracking-micro uppercase text-paper/40 mb-4">The agency</p>
+        <ul class="space-y-2.5 text-[13px]">
+          <li><a href="/about/" class="hover:text-paper transition-colors">About us</a></li>
+          <li><a href="/vetting/" class="hover:text-paper transition-colors">How we vet nannies</a></li>
+          <li><a href="/guarantee/" class="hover:text-paper transition-colors">Six-month guarantee</a></li>
+          <li><a href="/how-our-fee-works/" class="hover:text-paper transition-colors">How our fee works</a></li>
+          <li><a href="/reviews/" class="hover:text-paper transition-colors">Reviews</a></li>
+          <li><a href="/guides/" class="hover:text-paper transition-colors">Guides</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="text-[10px] tracking-micro uppercase text-paper/40 mb-4">More</p>
+        <ul class="space-y-2.5 text-[13px]">
+          <li><a href="/employers/" class="hover:text-paper transition-colors">For employers</a></li>
+          <li><a href="/nanny-jobs/" class="hover:text-paper transition-colors">Nanny jobs</a></li>
+          <li><a href="https://app.caringnannies.com/portal/family/status" class="hover:text-paper transition-colors">Client portal</a></li>
+          <li><a href="/privacy" class="hover:text-paper transition-colors">Privacy</a></li>
+          <li><a href="/terms" class="hover:text-paper transition-colors">Terms</a></li>
+          <li><a href="/sms-terms" class="hover:text-paper transition-colors">SMS Terms</a></li>
+        </ul>
+      </div>
       </div>
     </div>
     <div class="mt-12 pt-6 border-t border-paper/10 flex flex-col sm:flex-row justify-between gap-3 text-[11px] text-paper/40">
       <p>© 2026 Caring Nannies, LLC. All rights reserved.</p>
-      <p>Serving Austin &amp; San Antonio · Established 1989</p>
+      <p>Serving San Antonio &amp; Austin, Texas · Established 1989</p>
     </div>
   </div>
 </footer>

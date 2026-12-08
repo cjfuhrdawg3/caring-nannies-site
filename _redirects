@@ -11,3 +11,16 @@
 # Vanity subdomains for ads/print (each must be a domain alias in Netlify)
 https://atx.caringnannies.com/*   https://caringnannies.com/austin/  301!
 https://satx.caringnannies.com/*  https://caringnannies.com/  301!
+
+# San Antonio service pages live under /san-antonio/<service>/; the city page is the homepage.
+/san-antonio  /  301
+
+# Obvious alternates for the new pages
+/pricing     /how-our-fee-works/  301
+/fees        /how-our-fee-works/  301
+/jobs        /nanny-jobs/         301
+/careers     /nanny-jobs/         301
+/blog        /guides/             301
+
+# Build scripts are not part of the site
+/_build/*  /  404

@@ -32,7 +32,9 @@ if (document.referrer && !document.referrer.includes(window.location.hostname)) 
 }
 
 // The page decides the market. Millie falls back to ZIP when it needs to.
-const MARKET = window.location.pathname.startsWith('/austin') ? 'ATX' : 'SATX';
+// A page can also name its market outright (Austin guides live under /guides/).
+const MARKET = document.body.dataset.market
+  || (window.location.pathname.startsWith('/austin') ? 'ATX' : 'SATX');
 
 // ─── Navbar scroll effect ────────────────────────────────────────────────
 const navbar = document.getElementById('navbar');
